@@ -1,12 +1,7 @@
 {
-  "ok": true,
-  "checkedAt": "2026-12-25T09:14:08.210956+00:00",
+  "ok": false,
+  "checkedAt": "2026-12-26T08:50:04.692260+00:00",
   "lastSuccess": "2026-12-25T09:14:08.210956+00:00",
   "month": "2026-11",
-  "cities": 42,
-  "message": "同月租金与二手房价已核验",
-  "sources": [
-    "https://www.cih-index.com/data/index/esfHouse.html",
-    "https://www.cih-index.com/data/index/rentIndex.html"
-  ]
+  "message": "获取中指页面失败：https://www.cih-index.com/data/index/rentIndex.html"
 }
